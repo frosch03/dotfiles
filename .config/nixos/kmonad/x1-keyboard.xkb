@@ -13,19 +13,29 @@
   lsft z    x    c    v    b    n    m    ,    .    /    rsft
   lctl lmet lalt           spc            ralt kprt rctl
 )
- 
+
 (defalias
-  arr (tap-macro nlck (layer-toggle arrow))
+  arr (tap-macro esc (layer-toggle arrow))
   lhp (tap-next tab lmet)
   rhp (tap-next \ rmet)
+
+  met_a (tap-hold-next-release 200 a lmet)
+  alt_s (tap-hold-next-release 200 s lalt)
+  sft_d (tap-hold-next-release 200 d lsft)
+  ctl_f (tap-hold-next-release 200 f lctl)
+
+  ctl_j (tap-hold-next-release 200 j rctl)
+  sft_k (tap-hold-next-release 200 k rsft)
+  alt_l (tap-hold-next-release 200 l ralt)
+  met_; (tap-hold-next-release 200 ; rmet)
 )
 
 (deflayer default
-  grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc
-  @lhp q    w    e    r    t    y    u    i    o    p    [    ]    @rhp
-  @arr a    s    d    f    g    h    j    k    l    ;    '    ret
-  lsft z    x    c    v    b    n    m    ,    .    /    rsft
-  lctl lmet lalt           spc            ralt kprt rctl    
+  grv  1      2      3      4      5      6     7      8      9      0      -    =    bspc
+  @lhp q      w      e      r      t      y     u      i      o      p      [    ]    @rhp
+  @arr @met_a @alt_s @sft_d @ctl_f g      h     @ctl_j @sft_k @alt_l @met_; '    ret
+  lsft z      x      c      v      b      n     m      ,      .      /      rsft
+  lctl lmet lalt                   spc                 ralt   kprt   rctl      
 )
 
 (deflayer arrow
