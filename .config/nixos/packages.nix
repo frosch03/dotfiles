@@ -124,6 +124,9 @@ in
         unstable.wsjtx
         unstable.gridtracker
     
+        # blogging
+        publii
+        
         # steam
         steam
         xorg.libxcb
