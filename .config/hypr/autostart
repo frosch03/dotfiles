@@ -1,5 +1,4 @@
 wpaperd -d
 
 # idle
-swayidle -w timeout  3600 "swaylock  --color 000000" before-sleep "swaylock --color 000000" & # lock screen after 1h of idle
-swayidle -w timeout 22200 "systemctl sleep" &                                                 # sleep after 6h of idlej 
+swayidle -w timeout 22200 "systemctl sleep" &                                                 # sleep after 6h of idle
