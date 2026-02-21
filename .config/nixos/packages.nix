@@ -7,12 +7,13 @@ in
     environment.systemPackages = with pkgs; [
         unstable.emacs
         vscode
-        # firefox
         stdenv
         gnumake
         pkg-config
 
-    #    dotfrog
+        zotero
+        mc
+
         xcompmgr
         xcape
         dunst
@@ -158,9 +159,9 @@ in
         tuir # commandline reddit browser
 
         dosbox
-        unstable.minetest
+        unstable.luanti
 
-        linphone
+        # linphone # problems with mbedtls-2.28.10
         unstable.brave
 
         nodejs
