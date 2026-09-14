@@ -166,10 +166,21 @@ in
         unstable.luanti
 
         # linphone # problems with mbedtls-2.28.10
-        unstable.brave
+        # unstable.brave
+        (unstable.brave.override {
+          commandLineArgs = [
+            "--disable-features=WaylandWpColorManagerV1"
+          ];
+        })
 
         nodejs
     ];
+
+    environment.sessionVariables = {
+      QT_QPA_PLATFORM = "wayland;xcb";   # fallback included
+      QT_QPA_PLATFORMTHEME = "qt5ct";
+      QT_STYLE_OVERRIDE = "Fusion";
+    };
 
     services.picom.enable = false;
 

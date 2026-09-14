@@ -22,6 +22,7 @@ in
     "nwjs-0.102.1"
   ];
 
+
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
@@ -203,6 +204,7 @@ in
 
   environment.variables = {
     MOZ_USE_XINPUT2 = "1";
+    NIXOS_OZONE_WL = "1"; # Enable wayland for chromium-based apps (VSCode Discord Brave)
   };
 
   # TODO: Wenn NixOS config geupdated ist ... 
