@@ -153,8 +153,7 @@ in
         biber
 
         haskell-language-server
-
-        unstable.signal-desktop-bin
+        unstable.signal-desktop
         graphviz
         chromium
         nyxt
