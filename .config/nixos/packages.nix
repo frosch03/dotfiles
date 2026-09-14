@@ -124,7 +124,8 @@ in
         gqrx
         unstable.wsjtx
         unstable.gridtracker
-    
+
+        libsForQt5.qt5ct
         # blogging
         publii
         
