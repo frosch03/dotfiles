@@ -15,6 +15,9 @@
             unstable = import unstablepkgs {
               system = "x86_64-linux";
               config.allowUnfree = true;
+              config.permittedInsecurePackages = [
+                "nwjs-0.102.1"
+              ];
             };
           };
         }

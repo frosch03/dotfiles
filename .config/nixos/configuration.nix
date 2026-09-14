@@ -19,6 +19,7 @@ in
 
   nixpkgs.config.permittedInsecurePackages = [
     "erlang-22.3.4.24"
+    "nwjs-0.102.1"
   ];
 
   # Use the systemd-boot EFI boot loader.
