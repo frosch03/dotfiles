@@ -6,6 +6,7 @@ in
 {
     environment.systemPackages = with pkgs; [
         unstable.emacs
+        unstable.claude-code
         vscode
         stdenv
         gnumake
