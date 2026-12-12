@@ -2,7 +2,7 @@ default partial
 xkb_symbols "custom-frog" { 
     name[Group1] = "custom";
 
-    include "pc+us+us:2+inet(evdev)+group(shifts_toggle)+level3(ralt_switch_multikey)+ctrl(nocaps)+typo(base):1+typo(base):2"
+    include "pc+us+inet(evdev)+level3(ralt_switch_multikey)+ctrl(nocaps)+typo(base)"
     
     key <AC01> { [         a,          A,    adiaeresis,       Adiaeresis ] };
     key <AD07> { [         u,          U,    udiaeresis,       Udiaeresis ] };
