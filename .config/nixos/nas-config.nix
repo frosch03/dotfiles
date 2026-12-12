@@ -24,6 +24,7 @@ let
     { local = "data"; remote = "data"; }
     { local = "share"; remote = "share"; }
     { local = "home"; remote = "frosch03"; }
+    { local = "consume"; remote = "consume"; }
   ];
   box-mount = { local, remote }: {
     fileSystems."/mnt/the-box/${local}" = {
