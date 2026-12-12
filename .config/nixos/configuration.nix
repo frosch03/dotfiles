@@ -116,6 +116,8 @@ in
   #   keyMap = "us";
   # };
 
+  programs.nix-ld.enable = true;
+
   programs.hyprland = {
     enable = true;  
     withUWSM = true;
