@@ -1,11 +1,11 @@
 [Unit]
 Description=Zettelkasten Sync
-After=graphical.target
 
 [Service]
-Type=forking
-Environment=DISPLAY=:0
-ExecStart=/usr/bin/env bash -c 'unison -ui text zettelkastensync &'
+Type=simple
+# systemd user units get a minimal PATH; unison needs unison-fsmonitor for "repeat = watch"
+Environment=PATH=/run/current-system/sw/bin:/etc/profiles/per-user/%u/bin
+ExecStart=/run/current-system/sw/bin/unison -ui text -batch zettelkastensync
 Restart=always
 RestartSec=120
 
