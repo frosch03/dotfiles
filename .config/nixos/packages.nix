@@ -130,10 +130,6 @@ in
         # blogging
         publii
         
-        # steam
-        steam
-        xorg.libxcb
-        xorg.libXinerama
 
         (makeDesktopItem {
         name = "org-protocol";
@@ -212,6 +208,8 @@ in
         theme = "eastwood";
       };
     };
+
+    programs.steam.enable = true;
 
     programs.thunderbird.enable = false;
     programs.evolution.enable = true;
