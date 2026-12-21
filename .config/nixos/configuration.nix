@@ -525,6 +525,9 @@ in
 
   # ModemManager is enabled via networking.networkmanager (default)
 
+  # Needed for hardware.cpu.intel.updateMicrocode (and wifi/bt firmware)
+  hardware.enableRedistributableFirmware = true;
+
   # For Obelisk and:
   # for devx shell for haskell
   # via: https://discourse.haskell.org/t/jerry-rigging-ghcup-on-nixos/7295/7
