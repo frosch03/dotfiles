@@ -15,8 +15,6 @@ in
         mc
 
         xcompmgr
-        xcape
-        dunst
         feh
         xbindkeys
         lxappearance
@@ -47,8 +45,6 @@ in
         ffmpeg
         zenity
 
-        zsh
-        oh-my-zsh
         fzf
         keychain
         bc
@@ -62,7 +58,6 @@ in
 
         # For gsettings
         glib
-        arc-theme
 
         silver-searcher # was: ag
         unstable.xscreensaver
