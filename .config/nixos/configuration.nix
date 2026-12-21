@@ -149,7 +149,18 @@ in
     ''; 
   };
 
-  # TODO: Wenn NixOS config geupdated ist ... 
+  # Dark mode defaults for GTK3/GTK4/libadwaita; also read by Brave via xdg-desktop-portal
+  programs.dconf = {
+    enable = true;
+    profiles.user.databases = [{
+      settings."org/gnome/desktop/interface" = {
+        color-scheme = "prefer-dark";
+        gtk-theme = "Arc-Dark";
+      };
+    }];
+  };
+
+  # TODO: Wenn NixOS config geupdated ist ...
   hardware = {
     graphics = {
       enable = true;
