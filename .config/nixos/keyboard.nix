@@ -10,7 +10,7 @@
   };
   services.xserver.xkb.layout = "custom-frog";
   services.xserver.xkb.variant = "";  
-  services.xserver.xkb.options = "altgr-intl,altgr:altgr,terminate:ctrl_alt_bksp";  
+  services.xserver.xkb.options = "terminate:ctrl_alt_bksp";
 
   services.kmonad = {
     enable = true;
