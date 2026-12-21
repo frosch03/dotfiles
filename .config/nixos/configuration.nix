@@ -493,6 +493,9 @@ in
   # All values except 'enable' are optional.
   services.redshift = {
     enable = true;
+    # Hyprland/Wayland: redshift's randr method only affects XWayland
+    package = pkgs.gammastep;
+    executable = "/bin/gammastep";
     brightness = {
       # Note the string values below.
       day = "1";
