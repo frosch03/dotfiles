@@ -44,9 +44,6 @@ in
 
     # ACTION=="ADD", DRIVER=="usb", SUBSYSTEM=="usb", ATTRS{idVendor}=="17ef", ATTRS{idProduct}=="3082", ENV{DISPLAY}=":0", ENV{XAUTHORITY}="/home/frosch03/.Xauthority", RUN+="${pkgs.bash}/bin/bash /home/frosch03/.screenlayout/smallDual3K.sh"
     
-    KERNEL=="card0", SUBSYSTEM=="drm", ACTION=="change", ENV{DISPLAY}=":0", ENV{XAUTHORITY}="/home/frosch03/.Xauthority", RUN+="${pkgs.bash}/bin/bash -c /home/frosch03/bin/switchScreenLayout.sh"
-    KERNEL=="card0", SUBSYSTEM=="drm", ACTION=="change", ENV{DISPLAY}=":0", ENV{XAUTHORITY}="/home/frosch03/.Xauthority", RUN+="${pkgs.bash}/bin/sh -c 'echo == >> /home/frosch03/Desktop/udev-env.txt; env >> /home/frosch03/Desktop/udev-env.txt'"
-
     # original RTL2832U vid/pid (hama nano, for example)
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2832", ENV{ID_SOFTWARE_RADIO}="1", MODE="0660", GROUP="plugdev"
     SUBSYSTEMS=="usb", ATTRS{idVendor}=="1d50", ATTRS{idProduct}=="6089", ENV{ID_SOFTWARE_RADIO}="1", MODE="0660", GROUP="plugdev"
