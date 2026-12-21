@@ -1,0 +1,27 @@
+#!/bin/sh
+# Switch GTK / libadwaita / Brave between light and dark by hand.
+# Usage: darkmode-toggle [dark|light]   (no argument: toggle)
+# Note: gammastep's darkmode hook resets this at the next day/night change.
+
+IFACE=org.gnome.desktop.interface
+
+case "$1" in
+  dark|light) mode=$1 ;;
+  "")
+    if [ "$(gsettings get $IFACE color-scheme)" = "'prefer-dark'" ]; then
+      mode=light
+    else
+      mode=dark
+    fi
+    ;;
+  *) echo "Usage: $(basename "$0") [dark|light]" >&2; exit 1 ;;
+esac
+
+if [ "$mode" = dark ]; then
+  gsettings set $IFACE color-scheme prefer-dark
+  gsettings set $IFACE gtk-theme Arc-Dark
+else
+  gsettings set $IFACE color-scheme prefer-light
+  gsettings set $IFACE gtk-theme Arc
+fi
+echo "$mode"
