@@ -524,13 +524,7 @@ in
   # Blacklist DVB-T
   boot.extraModprobeConfig = "blacklist dvb_usb_rtl28xxu";
 
-  # Modem Manager
-  systemd = {
-    services = {
-      ModemManager.enable = true;
-      ModemManager.wantedBy = [ "default.target" ];
-    };
-  };
+  # ModemManager is enabled via networking.networkmanager (default)
 
   # For Obelisk and:
   # for devx shell for haskell
