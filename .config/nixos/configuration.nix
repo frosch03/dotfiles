@@ -143,10 +143,6 @@ in
     # dpi = 163;
     windowManager.xmonad.enable = true;
     windowManager.xmonad.enableContribAndExtras = true;
-    desktopManager.gnome.extraGSettingsOverrides = ''
-      [org.gnome.desktop.interface]
-      gtk-theme='Arc-Dark'
-    ''; 
   };
 
   # Dark mode defaults for GTK3/GTK4/libadwaita; also read by Brave via xdg-desktop-portal
