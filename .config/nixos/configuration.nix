@@ -471,6 +471,10 @@ in
 
   security.sudo = {
     enable = true;
+    # Show * for each typed character at the password prompt
+    extraConfig = ''
+      Defaults pwfeedback
+    '';
     extraRules = [
       { commands = [{
           command = "/run/current-system/sw/bin/tlp chargeonce";
