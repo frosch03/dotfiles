@@ -79,10 +79,6 @@ in
         w3m
 
         ghc
-        haskellPackages.X11
-        haskellPackages.xmonad
-        haskellPackages.xmonad-extras
-        haskellPackages.xmonad-contrib
 
         python3
         poetry
