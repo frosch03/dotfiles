@@ -8,7 +8,6 @@ in
         unstable.emacs
         unstable.claude-code
         vscode
-        stdenv
         gnumake
         pkg-config
 
