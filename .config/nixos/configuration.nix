@@ -40,8 +40,6 @@ in
     SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="84:A9:38:A9:61:91", NAME="eth0"
     SUBSYSTEM=="net", ACTION=="add", ATTR{address}=="F4:A4:75:A2:28:30", NAME="wlan0"
 
-    ACTION=="add", SUBSYSTEM=="backlight", KERNEL=="intel_backlight", MODE="0666", RUN+="${pkgs.coreutils}/bin/chmod a+w /sys/class/backlight/%k/brightness"
-
     # ACTION=="add", DRIVER=="usb", SUBSYSTEM=="usb", ATTRS{idVendor}=="17ef", ATTRS{idProduct}=="3082", ENV{DISPLAY}=":0", ENV{XAUTHORITY}="/home/frosch03/.Xauthority", RUN+="${pkgs.bash}/bin/sh -c 'echo == >> /home/frosch03/Desktop/udev-env.txt; env >> /home/frosch03/Desktop/udev-env.txt'"
 
     # ACTION=="ADD", DRIVER=="usb", SUBSYSTEM=="usb", ATTRS{idVendor}=="17ef", ATTRS{idProduct}=="3082", ENV{DISPLAY}=":0", ENV{XAUTHORITY}="/home/frosch03/.Xauthority", RUN+="${pkgs.bash}/bin/bash /home/frosch03/.screenlayout/smallDual3K.sh"
