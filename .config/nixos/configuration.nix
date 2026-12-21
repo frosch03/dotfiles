@@ -317,9 +317,9 @@ in
       CPU_MIN_PERF_ON_BAT = 0;
       CPU_MAX_PERF_ON_BAT = 50;
 
-      # Optional helps save long term battery health
-      START_CHARGE_THRESH_BAT0 = 40; # 40 and bellow it starts to charge
-      STOP_CHARGE_THRESH_BAT0 = 90; # 90 and above it stops charging
+      # Battery health: charge only below 55%, stop at 82%
+      START_CHARGE_THRESH_BAT0 = 55;
+      STOP_CHARGE_THRESH_BAT0 = 82;
 
     };
   };
