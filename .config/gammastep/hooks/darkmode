@@ -1,5 +1,5 @@
 #!/bin/sh
-# gammastep hook: switch GTK / libadwaita / Brave between light and dark
+# gammastep hook: switch GTK / libadwaita / Brave / VS Code between light and dark
 # Called as: <hook> period-changed <old-period> <new-period>
 # Periods: none, daytime, transition, night
 
@@ -7,15 +7,27 @@
 
 GSETTINGS=/run/current-system/sw/bin/gsettings
 IFACE=org.gnome.desktop.interface
+SED=/run/current-system/sw/bin/sed
+VSCODE_SETTINGS=${XDG_CONFIG_HOME:-$HOME/.config}/Code/User/settings.json
+VSCODE_DARK="GitHub Dark Dimmed"
+VSCODE_LIGHT="GitHub Light Default"
+
+# VS Code watches settings.json and applies the new theme right away.
+set_vscode_theme() {
+  [ -f "$VSCODE_SETTINGS" ] || return 0
+  "$SED" -i 's/\("workbench\.colorTheme"[[:space:]]*:[[:space:]]*\)"[^"]*"/\1"'"$1"'"/' "$VSCODE_SETTINGS"
+}
 
 case "$3" in
   daytime)
     "$GSETTINGS" set "$IFACE" color-scheme prefer-light
     "$GSETTINGS" set "$IFACE" gtk-theme Arc
+    set_vscode_theme "$VSCODE_LIGHT"
     ;;
   night)
     "$GSETTINGS" set "$IFACE" color-scheme prefer-dark
     "$GSETTINGS" set "$IFACE" gtk-theme Arc-Dark
+    set_vscode_theme "$VSCODE_DARK"
     ;;
   # transition: keep whatever is currently set
 esac
